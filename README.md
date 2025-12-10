@@ -71,5 +71,42 @@ You can test the prediction system live and get your recommended role instantly.
 
 # 📂 Project Structure
 
+smart-career-prediction-using-ml/
+│── ml_model/
+│   ├── bestmodel.pkl
+│   ├── dataset.csv
+│   ├── model_training.ipynb
+│
+│── finalapp/
+│   ├── templates/
+│   │   ├── home.html
+│   │   ├── result.html
+│   ├── views.py
+│   ├── urls.py
+│
+│── static/
+│
+│── manage.py
+│── README.md
+│── requirements.txt
+
+# 1️⃣ Clone the Repository
+git clone https://github.com/Sharatpsd/smart-career-prediction-using-ml.git
+cd smart-career-prediction-using-ml
+
+# 2️⃣ Install Dependencies
+pip install -r requirements.txt
+
+# 3️⃣ Run Django Server
+python manage.py runserver
+
+http://127.0.0.1:8000/
+
+👨‍💻 Contributors 
+| Name           | ID        |
+| -------------- | --------- |
+| Sharat Acharja | 221902061 |
+| Kamrul Hasan   | 221902307 |
+| Rasel Miah     | 221902059 |
 
 
